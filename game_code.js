@@ -74,7 +74,7 @@ class Nova2d {
         this.ctx.fillStyle = 'rgba(255, 255, 255, 0.3)'; 
         this.ctx.textAlign = 'center';
         this.ctx.textBaseline = 'middle';
-        this.ctx.fillText('Hello, Nova2d!', this.canvas.width / 2, this.canvas.height / 2);
+        this.ctx.fillText('Hello, Nova2d-JS!', this.canvas.width / 2, this.canvas.height / 2);
 
         this.player.draw(this.ctx);
     }
